@@ -129,3 +129,57 @@ footer{
     color: white;
 
 }
+
+footer a {
+    color: #ffffff;
+    display: -webkit-flex;
+    display: flex;
+}
+
+footer ul li{
+    list-style-type: none;
+    display: inline-block;
+    padding: 5px 25px 5px;
+
+}
+
+#footerText{
+    -webkit-flex: 1;
+    -ms-flex: 1;
+    flex: 1;
+}
+
+#footerNav{
+    display: flex;
+    justify-content: flex-end;
+}
+
+.listCheckmark{
+    list-style-type: none;
+    margin: 25px;
+
+}
+
+ul.listCheckmark li:before{
+    content: "✓ ";
+    font-weight: bold;
+    right: -25px;
+}
+
+
+button{
+    background-color:#1D4ED8;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    font: 18px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color:#111827;
+    
+}
