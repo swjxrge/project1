@@ -24,7 +24,7 @@
                 <ul>
                     <li><a href="index.html">Home</a></li>
                     <li><a href="about.html">About</a></li>
-                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
                 </ul>
             </nav>
     </div>
@@ -42,23 +42,26 @@
     <section class="shadow">
             <div class="flexContainer">
                 <h2>Send us a message</h2>
-                <form>
-                <label>Full Name*</label>
-                <input type="text" id="fullName" name="fullName" required>
-                
-                <label>Email Address*</label>
-                <input type="email" id="email" name="email" required>
 
-                <label>Subject*</label>
+                <form action="mailto:jm5559100@gmail.com" method="post" enctype="text/plain">
+                <label for="name">Full Name*:</label><br>
+        <input type="text" id="name" name="name" value="Enter your full name"><br><br>
+
+        <label for="email">Email*:</label><br>
+        <input type="email" id="email" name="email" value="your.email@example.com"><br><br>
+
+                <label for="subject">Subject*</label><br>
                 <select id="subject" name="subject" required>
-                    <option>Web Design I</option>
-                    <option>Web Design II</option>
+                    <option value="">Select a subject</option>
+                    <option value="Web Design I">Web Design I</option>
+                    <option value="Web Design II">Web Design II</option>
                 </select>
-
-                <label>Message*</label>
-                <textarea id="message" name="message" required></textarea>
-                </form>
-                <button type="submit">Send Message</button>
+<br><br>
+                <label for="message">Message*</label><br>
+                <textarea id="message" name="message" required ></textarea><br>
+                <br>
+                <input type="submit" value="Send Message">
+ </form>
             </div>
     </section>
 

@@ -1,3 +1,15 @@
+nav a {
+    color:white;
+    padding: 16px 24px;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+nav a.active{
+    background: black;
+}
+
+
 body{
     margin: 0;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -49,6 +61,7 @@ main{
     gap: 20px;
     align-items: center;
     justify-content: space-between;
+    
 }
 
 .flexItem{
@@ -64,18 +77,17 @@ section{
 
 .shadow{
     box-shadow: 10px 10px 5px lightgray;
-    border: 1px solid gray;
+    border: 1px #DFDDDD solid;
     border-radius: 20px;
 }
 
 #heroIcon{
-    background-color: #1d4ed8;
-    border-radius: 10px;
-    font-size: 80px;
+    
+    font-size: 120px;
 
     margin: 0;
-    height: 200px;
-    text-align: center;
+    transform: translateY(50px);
+    transform: translateX(35px);
 }
 
 .circleGreen{
@@ -182,4 +194,31 @@ button{
 button:hover{
     background-color:#111827;
     
+}
+
+.heroIconBox{
+    width: 309px;
+    height: 284px;
+    background-color: #1d4ed8;
+    border-radius: 20px;
+display: flex;
+jusify-content: center;
+align-items: center;
+flex: 0 0 309px;
+}
+
+.AboutThisProject{
+    text-align: center;
+    justifying-content: center;
+    
+ width: 1,080px;
+
+Height: 202px;
+
+Top: 186px;
+
+Left: 189px;
+Radius: 20px;
+
+Border: 1px
 }
