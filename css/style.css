@@ -97,7 +97,7 @@ section{
     background-color: #15803d;
     text-align: center;
     font-size: 60px;
-    margin: 0;
+    margin: 0 ;
     padding: 0;
 }
 
@@ -108,7 +108,7 @@ section{
     background-color: #7e22ce;
     text-align: center;
     font-size: 60px;
-    margin: 0;
+    margin: 0 ;
     padding: 0;
 }
 
@@ -119,7 +119,7 @@ section{
     background-color: #f97316;
     text-align: center;
     font-size: 60px;
-    margin: 0;
+    margin: 0 ;
     padding: 0;
 }
 
@@ -130,7 +130,7 @@ section{
     background-color: #1d4ed8;
     text-align: center;
     font-size: 60px;
-    margin: 0;
+    margin: 0 ;
     padding: 0;
 }
 
@@ -208,17 +208,245 @@ flex: 0 0 309px;
 }
 
 .AboutThisProject{
-    text-align: center;
-    justifying-content: center;
+    width: 663;
+height: 57;
+top: 294px;
+left: 397px;
+border-width: 1px;
+angle: 0 deg;
+opacity: 1;
+text-align: center;
+}
+
+.AboutThisProjectH1{
+
+font-weight: 700;
+font-style: Bold;
+font-size: 36px;
+
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+
+.AboutThisProjectText{
     
- width: 1,080px;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
 
-Height: 202px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
 
-Top: 186px;
+}
 
-Left: 189px;
-Radius: 20px;
+.bookEmoji{
+    
+font-weight: 700;
+font-style: Bold;
+font-size: 128px;
 
-Border: 1px
+line-height: 100%;
+letter-spacing: 0%;
+
+
+}
+
+.ourMissionContainer{
+width: 1080;
+height: 300;
+top: 417px;
+left: 197px;
+border-width: 1px;
+angle: 0 deg;
+opacity: 1;
+border-radius: 20px;
+
+}
+.heroIconBox2{
+    width: 309px;
+    height: 284px;
+    background-color: #1d4ed8;
+    border-radius: 20px;
+display: flex;
+jusify-content: center;
+align-items: center;
+flex: 0 0 309px;
+}
+#heroIcon2{
+    
+    font-size: 120px;
+
+    margin: 0;
+    transform: translateY(50px);
+    transform: translateX(35px);
+}
+
+.abt{
+    
+font-style: bold;
+
+font-size: 36px;
+
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+color: #ffffff;
+
+}
+.ourMissionBox{
+    width: 536;
+height: 164;
+top: 479px;
+left: 670px;
+border-width: 1px;
+angle: 0 deg;
+opacity: 1;
+
+}
+.ourMissionStatement{
+
+font-weight: 700;
+font-style: Bold;
+font-size: 32px;
+
+line-height: 100%;
+letter-spacing: 0%;
+
+
+}
+
+.ourMissionText{
+   
+
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+
+.3abt{
+    width: 99;
+height: 58;
+top: 793px;
+left: 1049px;
+angle: 0 deg;
+opacity: 1;
+
+}
+
+.abt1{
+    text-align: center;
+    background-color: #1d4ed8;
+    justify-content: center;
+}
+
+.abt2{
+    background: #7E22CE;
+    justify-content: center;
+    text-align: center;
+}
+
+.abt3{
+    background: #15803D;
+    justify-content: center;
+    text-align: center;
+}
+
+.abtp{
+    
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+color: #ffffff;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+
+}
+
+.meetTheTeam{
+    
+font-weight: 700;
+font-style: Bold;
+font-size: 32px;
+
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+
+}
+
+.teamcircles{
+    width: 941px;
+height: 197px;
+top: 1043px;
+left: 259px;
+border-width: 1px;
+angle: 0 deg;
+opacity: 1;
+text-align: center;
+
+}
+
+.circleGreenabt{
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    background-color: #15803d;
+    text-align: center;
+    font-size: 60px;
+    margin: 0 auto;
+    padding: 0;
+}
+
+.circlePurpleabt{
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    background-color: #7e22ce;
+    text-align: center;
+    font-size: 60px;
+    margin: 0 auto;
+    padding: 0;
+}
+
+.circleOrangeabt{
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    background-color: #f97316;
+    text-align: center;
+    font-size: 60px;
+    margin: 0 auto;
+    padding: 0;
+}
+
+.abtcircleh3{
+    
+font-weight: 700;
+font-style: Bold;
+font-size: 24px;
+
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+
+}
+
+.aboutcircleText{
+    
+
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+
 }
