@@ -33,15 +33,17 @@
 <main>
 
     <section class="shadow">
-        <div class="flexContainer">
-            <h1>Contact Us</h1>
-            <p>Have questions for us? Fill out the form below and we'll get back to you as soon as possible.</p>
-        </div>
+        
+            <h1 class="contactUsh1 contactUsBox1">Contact Us</h1>
+            <p class="contactUsBox1text">Have questions for us? Fill out the form below and we'll get back to you as soon as possible.</p>
+        
     </section>
 
-    <section class="shadow">
-            <div class="flexContainer">
-                <h2>Send us a message</h2>
+   <section class="contactLayout">
+    <section class="shadow formSection">
+        <h2>Send us a message</h2>
+            <div class="formBox">
+                
 
                 <form action="mailto:jm5559100@gmail.com" method="post" enctype="text/plain">
                 <label for="name">Full Name*:</label><br>
@@ -60,51 +62,64 @@
                 <label for="message">Message*</label><br>
                 <textarea id="message" name="message" required ></textarea><br>
                 <br>
-                <input type="submit" value="Send Message">
+                <input type="submit" value="Send Message" class="submitbutton">
  </form>
             </div>
     </section>
-
-    <section class="shadow">
-                <div class="flexContainer">
-                    <h2>Contact Info</h2>
-                    <div class="flexItem">
-                    <p class="circleBlue"> &#x1F4E7;</p>
-                        <h3>Email</h3>
-                        <p>info@student.edu</p>
+<div class="rightSide">
+    <section class="shadow contactBox">
+                <div class="contactInfoContent">
+                    <h2 class="contactEmailH3">Contact Info</h2>
+                    <div class="contactItem">
+                        <p class="contactcircleBlue"> &#x1F4E7;</p>
+                        <div class="contactShift">   
+                            <h3 class="contactEmailH3">Email</h3>
+                            <p class="contactInfoText">info@student.edu</p>
+                        </div>
                     </div>
 
-                    <div class="flexItem">
-                    <p class="circleGreen"> &#x1F4F1;</p>
-                        <h3>Phone</h3>
-                        <p>(555)-123-7639</p>
+                    <div class="contactItem">
+                    <p class="contactcircleGreen"> &#x1F4F1;</p>
+                        <div class="contactShift">   
+                             <h3 class="contactEmailH3">Phone</h3>
+                            <p class="contactInfoText">(555)-123-7639</p>
+                        </div>
                     </div>
 
-                    <div class="flexItem">
-                    <p class="circlePurple"> &#x1F4CD;</p>
-                        <h3>Location</h3>
-                        <p>123 Learning Lane <br> Houston, TX 77002</p>
+                    <div class="contactItem">
+                    <p class="contactcirclePurple"> &#x1F4CD;</p>
+                        <div class="contactShift">
+                            <h3 class="contactEmailH3">Location</h3>
+                            <p class="contactInfoText">123 Learning Lane <br> Houston, TX 77002</p>
+                        </div>
                     </div>
 
                 </div>
 
     </section>
-        <section>
-            <div class="flexContainer">
-                <h2>Office Hours</h2>
-                <div class="flexItem">
-                    <p>Monday - Friday:      9:00 AM - 5:00 PM</p>
-                    <p>Saturday: 10:00 AM - 2:00 PM</p>
-                    <p>Sunday: Closed</p>
+        <section class="shadow officeHoursBox">
+            <div >
+                <h2 class="hoursfontHeadline">Office Hours</h2>
+                <div class="hoursfontText">
+                    <div class="hoursItem">
+                        <p>Monday - Friday:</p>
+                        <p class="hoursBold">9:00 AM - 5:00 PM</p>    
+                    </div>
+                    <div class="hoursItem">
+                        <p>Saturday:</p>
+                     <p class="hoursBold">10:00 AM - 2:00 PM</p>
+                    </div>
+                    <div class="hoursItem">
+                     <p>Sunday:</p>
+                        <p class="hoursBold">Closed</p>
+                    </div>
                 </div>
             </div>
 
-
-
-
         </section>
+        </div>
 
-
+    </section>
 
 
 
